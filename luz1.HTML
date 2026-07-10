@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>פורחות על המגרש - מסיבת סיום</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fcf8f2;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border: 1px solid #e1d5c9;
+        }
+
+        h1 {
+            text-align: center;
+            color: #bc7c6c;
+            margin-bottom: 5px;
+            font-size: 2.2rem;
+        }
+
+        h2 {
+            text-align: center;
+            color: #555;
+            margin-top: 0;
+            font-size: 1.3rem;
+            font-weight: normal;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+            color: #666;
+        }
+
+        /* טבלת קבוצות עליונה */
+        .teams-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .teams-table th, .teams-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            font-weight: bold;
+        }
+
+        .teams-table th {
+            background-color: #f5f5f5;
+            color: #444;
+        }
+
+        /* צבעי פסטל לקבוצות */
+        .bg-purple { background-color: #e2d4f0; }
+        .bg-peach  { background-color: #ffdcd0; }
+        .bg-pink   { background-color: #fbcce3; }
+        .bg-green  { background-color: #d2f5d6; }
+        .bg-blue   { background-color: #cce9ff; }
+        .bg-mustard { background-color: #f7e7ad; }
+        .bg-lightblue { background-color: #d0f4f7; }
+
+        /* טבלת לו"ז מרכזית */
+        .schedule-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        .schedule-table th, .schedule-table td {
+            border: 1px solid #ccc;
+            padding: 12px 8px;
+        }
+
+        .schedule-table th {
+            background-color: #2c3e50;
+            color: #ffffff;
+            font-size: 1rem;
+        }
+
+        .schedule-table .header-main {
+            background-color: #1a252f;
+            font-size: 1.1rem;
+        }
+
+        .schedule-table tr:nth-child(even) {
+            background-color: #fafafa;
+        }
+
+        .special-row {
+            background-color: #f9f0ea !important;
+            font-weight: bold;
+        }
+
+        .important-text {
+            color: #d9534f;
+            font-size: 1.1rem;
+            animation: pulse 2s infinite;
+        }
+
+        .match-cell {
+            font-weight: 500;
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+            align-items: center;
+        }
+
+        .team-badge {
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .vs {
+            font-size: 0.8rem;
+            color: #888;
+            font-weight: normal;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>"פורחות על המגרש"</h1>
+    <h2>מסיבת סיום – קיץ תשפ"ו</h2>
+    <p class="subtitle">להלן לו"ז המשחקים בחלוקה לפי קבוצות.<br>כל קבוצה משחקת 4 סבבים, בכל סבב מול קבוצה אחרת.</p>
+
+    <table class="teams-table">
+        <tr>
+            <th class="bg-purple">קבוצה 1</th>
+            <th class="bg-peach">קבוצה 2</th>
+            <th class="bg-pink">קבוצה 3</th>
+            <th class="bg-green">קבוצה 4</th>
+            <th class="bg-blue">קבוצה 5</th>
+            <th class="bg-mustard">קבוצה 6</th>
+            <th class="bg-lightblue">קבוצה 7</th>
+        </tr>
+        <tr>
+            <td class="bg-purple">סגול</td>
+            <td class="bg-peach">אפרסק</td>
+            <td class="bg-pink">ורוד</td>
+            <td class="bg-green">ירוק</td>
+            <td class="bg-blue">כחול</td>
+            <td class="bg-mustard">חרדל</td>
+            <td class="bg-lightblue">תכלת</td>
+        </tr>
+        <tr>
+            <td>אסתי שטיפנהולץ</td>
+            <td>יוכי שטיגליץ</td>
+            <td>אילה זלזניק</td>
+            <td>אורלי</td>
+            <td>מיכל הלל</td>
+            <td>חני ברונז</td>
+            <td>שיראל</td>
+        </tr>
+    </table>
+
+    <table class="schedule-table">
+        <thead>
+            <tr class="header-main">
+                <th rowspan="2" style="width: 15%;">מספר משחק</th>
+                <th rowspan="2" style="width: 12%;">שעת התחלה</th>
+                <th rowspan="2" style="width: 13%;">שעת סיום</th>
+                <th colspan="2">רשת 1 (רשת A)</th>
+                <th colspan="2">רשת 2 (רשת B)</th>
+            </tr>
+            <tr>
+                <th style="width: 15%;">קבוצה א'</th>
+                <th style="width: 15%;">קבוצה ב'</th>
+                <th style="width: 15%;">קבוצה א'</th>
+                <th style="width: 15%;">קבוצה ב'</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="special-row">
+                <td>קבלת פנים</td>
+                <td>19:30</td>
+                <td>19:45</td>
+                <td colspan="4">כיבוד, הגרלה וחלוקת מטפחות לפי קבוצות</td>
+            </tr>
+            <tr class="special-row">
+                <td>חימום</td>
+                <td>19:45</td>
+                <td>20:00</td>
+                <td colspan="4" class="important-text">סופר חשוב! אל תוותרי!!</td>
+            </tr>
+            <tr>
+                <td>סבב 1</td>
+                <td>20:00</td>
+                <td>20:20</td>
+                <td><span class="team-badge bg-lightblue">תכלת</span></td>
+                <td><span class="team-badge bg-purple">סגול</span></td>
+                <td><span class="team-badge bg-peach">אפרסק</span></td>
+                <td><span class="team-badge bg-pink">ורוד</span></td>
+            </tr>
+            <tr>
+                <td>סבב 2</td>
+                <td>20:20</td>
+                <td>20:40</td>
+                <td><span class="team-badge bg-lightblue">תכלת</span></td>
+                <td><span class="team-badge bg-green">ירוק</span></td>
+                <td><span class="team-badge bg-blue">כחול</span></td>
+                <td><span class="team-badge bg-mustard">חרדל</span></td>
+            </tr>
+            <tr>
+                <td>סבב 3</td>
+                <td>20:40</td>
+                <td>21:00</td>
+                <td><span class="team-badge bg-lightblue">תכלת</span></td>
+                <td><span class="team-badge bg-peach">אפרסק</span></td>
+                <td><span class="team-badge bg-purple">סגול</span></td>
+                <td><span class="team-badge bg-green">ירוק</span></td>
+            </tr>
+            <tr>
+                <td>סבב 4</td>
+                <td>21:00</td>
+                <td>21:20</td>
+                <td><span class="team-badge bg-lightblue">תכלת</span></td>
+                <td><span class="team-badge bg-blue">כחול</span></td>
+                <td><span class="team-badge bg-pink">ורוד</span></td>
+                <td><span class="team-badge bg-mustard">חרדל</span></td>
+            </tr>
+            <tr>
+                <td>סבב 5</td>
+                <td>21:20</td>
+                <td>21:40</td>
+                <td><span class="team-badge bg-purple">סגול</span></td>
+                <td><span class="team-badge bg-peach">אפרסק</span></td>
+                <td><span class="team-badge bg-pink">ורוד</span></td>
+                <td><span class="team-badge bg-blue">כחול</span></td>
+            </tr>
+            <tr>
+                <td>סבב 6</td>
+                <td>21:40</td>
+                <td>22:00</td>
+                <td><span class="team-badge bg-purple">סגול</span></td>
+                <td><span class="team-badge bg-pink">ורוד</span></td>
+                <td><span class="team-badge bg-green">ירוק</span></td>
+                <td><span class="team-badge bg-mustard">חרדל</span></td>
+            </tr>
+            <tr>
+                <td>סבב 7</td>
+                <td>22:00</td>
+                <td>22:20</td>
+                <td><span class="team-badge bg-peach">אפרסק</span></td>
+                <td><span class="team-badge bg-mustard">חרדל</span></td>
+                <td><span class="team-badge bg-green">ירוק</span></td>
+                <td><span class="team-badge bg-blue">כחול</span></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>
